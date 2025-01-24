@@ -1,0 +1,1 @@
+Command to build Docker: **docker build -t react-learning .**
